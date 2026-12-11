@@ -1,6 +1,9 @@
 import { Navigate, Route, Routes } from "react-router-dom";
 import type { ReactElement } from "react";
 import { Layout } from "./components/Layout";
+import { CSharpChapterPage } from "./pages/CSharpChapterPage";
+import { CSharpExamPage } from "./pages/CSharpExamPage";
+import { CSharpPage } from "./pages/CSharpPage";
 import { CurriculumPage } from "./pages/CurriculumPage";
 import { DashboardPage } from "./pages/DashboardPage";
 import { LearningModulePage } from "./pages/LearningModulePage";
@@ -34,6 +37,9 @@ export default function App() {
         <Route path="/learning" element={<LearningPage />} />
         <Route path="/learning/:moduleId" element={<LearningModulePage />} />
         <Route path="/curriculum" element={<CurriculumPage />} />
+        <Route path="/csharp" element={<CSharpPage />} />
+        <Route path="/csharp/pruefung" element={<CSharpExamPage />} />
+        <Route path="/csharp/:chapterId" element={<CSharpChapterPage />} />
       </Route>
     </Routes>
   );

@@ -1,6 +1,7 @@
 import { FormEvent, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { login } from "../api/auth";
+import { isDemoMode } from "../api/demoStore";
 
 export function LoginPage() {
   const navigate = useNavigate();
@@ -31,6 +32,12 @@ export function LoginPage() {
         <p className="mt-2 text-slate-400">
           Melde dich an und tracke deinen IHK-Lernfortschritt.
         </p>
+
+        {isDemoMode && (
+          <div className="mt-6 rounded-lg border border-emerald-900 bg-emerald-950 p-3 text-sm text-emerald-200">
+            Online-Demo: einfach auf „Einloggen“ klicken. Daten bleiben nur in diesem Browser.
+          </div>
+        )}
 
         {error && (
           <div className="mt-6 rounded-lg border border-red-900 bg-red-950 p-3 text-sm text-red-200">

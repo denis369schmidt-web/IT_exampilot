@@ -2,6 +2,18 @@
 
 **ExamPilot** is a professional portfolio project for tracking IHK learning progress, exam preparation topics, and personal study performance.
 
+## Live-Demo
+
+**https://denis369schmidt-web.github.io/IT_exampilot/**
+
+Die Online-Demo läuft komplett im Browser (GitHub Pages, ohne Backend): einfach auf „Einloggen“ klicken. Daten werden nur im eigenen Browser gespeichert. Lokal läuft die volle Version mit Express-API, Prisma und Datenbank (siehe unten).
+
+Highlights:
+
+- **IHK-Lern-Dashboard** mit Fortschritt für AP1/AP2
+- **Interaktiver C#-Kurs**: 18 Kapitel von Variablen bis Entwurfsmuster, 120 Aufgaben (Multiple Choice, Ausgabe vorhersagen, Lückencode, Programmieraufgaben mit Musterlösung) und eine Prüfungssimulation mit IHK-Notenschlüssel. Alle Ausgabe-Aufgaben wurden mit dem echten .NET-Compiler verifiziert.
+- Lernmodule und Lehrplan für Anwendungsentwicklung
+
 The project demonstrates:
 
 - Full-stack architecture

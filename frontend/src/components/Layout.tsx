@@ -25,6 +25,9 @@ export function Layout() {
             <Link to="/curriculum" className="hover:text-white">
               Lehrplan
             </Link>
+            <Link to="/csharp" className="font-semibold text-violet-300 hover:text-violet-200">
+              C# lernen
+            </Link>
             <button
               onClick={logout}
               className="rounded-lg bg-slate-800 px-3 py-2 hover:bg-slate-700"
